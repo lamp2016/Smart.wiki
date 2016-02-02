@@ -1,1 +1,1 @@
-Welcome to the Smart wiki!
+给你103分，一分感动，一分恩爱，还有一分不怕你骄傲！
